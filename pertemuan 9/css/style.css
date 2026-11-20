@@ -1,0 +1,51 @@
+/* Tampilan dasar halaman */
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    padding: 15px 0;
+}
+
+/* Header dashboard */
+header .p-4 {
+    border-left: 5px solid #0d6efd;
+}
+
+/* Statistic Cards */
+.statistik-card {
+    border-radius: 12px;
+    transition: transform 0.2s ease;
+}
+
+.statistik-card:hover {
+    transform: translateY(-3px);
+}
+
+/* Bagian tabel */
+.table {
+    margin-bottom: 0;
+}
+
+.table th,
+.table td {
+    white-space: nowrap;
+}
+
+/* Footer */
+footer {
+    font-size: 14px;
+}
+
+/* Tampilan layar HP */
+@media (max-width: 575.98px) {
+    header h2 {
+        font-size: 22px;
+    }
+
+    .statistik-card .card-body {
+        padding: 20px;
+    }
+}

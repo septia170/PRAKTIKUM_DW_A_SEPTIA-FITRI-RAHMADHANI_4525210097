@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Akademik</title>
+
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS Sendiri -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                Dashboard Akademik
+            </a>
+
+            <span class="text-white small">
+                Admin Akademik
+            </span>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="container mt-4">
+        <div class="p-4 bg-white rounded shadow-sm">
+            <h2 class="fw-bold mb-2">Dashboard Akademik</h2>
+
+            <p class="text-secondary mb-0">
+                Informasi ringkasan data mahasiswa dan akademik.
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container my-4">
+
+        <!-- Statistic Cards -->
+        <section class="mb-4">
+
+            <h4 class="fw-bold mb-3">Statistik Akademik</h4>
+
+            <div class="row g-3">
+
+                <!-- Card 1 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card statistik-card border-0 shadow-sm h-100">
+                        <div class="card-body">
+                            <p class="text-secondary mb-2">
+                                Total Mahasiswa
+                            </p>
+
+                            <h3 class="fw-bold text-primary">
+                                1.250
+                            </h3>
+
+                            <span class="badge text-bg-primary">
+                                Mahasiswa
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card statistik-card border-0 shadow-sm h-100">
+                        <div class="card-body">
+                            <p class="text-secondary mb-2">
+                                Total Dosen
+                            </p>
+
+                            <h3 class="fw-bold text-success">
+                                85
+                            </h3>
+
+                            <span class="badge text-bg-success">
+                                Dosen
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card statistik-card border-0 shadow-sm h-100">
+                        <div class="card-body">
+                            <p class="text-secondary mb-2">
+                                Program Studi
+                            </p>
+
+                            <h3 class="fw-bold text-warning">
+                                8
+                            </h3>
+
+                            <span class="badge text-bg-warning">
+                                Program Studi
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="card statistik-card border-0 shadow-sm h-100">
+                        <div class="card-body">
+                            <p class="text-secondary mb-2">
+                                Mahasiswa Aktif
+                            </p>
+
+                            <h3 class="fw-bold text-danger">
+                                1.180
+                            </h3>
+
+                            <span class="badge text-bg-danger">
+                                Aktif
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Data Mahasiswa -->
+        <section class="card border-0 shadow-sm">
+
+            <div class="card-body">
+
+                <!-- Judul Tabel -->
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-3 gap-2">
+
+                    <div>
+                        <h4 class="fw-bold mb-1">
+                            Data Mahasiswa
+                        </h4>
+
+                        <p class="text-secondary mb-0">
+                            Daftar mahasiswa yang terdaftar.
+                        </p>
+                    </div>
+
+                    <button class="btn btn-primary">
+                        + Tambah Data
+                    </button>
+
+                </div>
+
+                <!-- Tabel Responsif -->
+                <div class="table-responsive">
+
+                    <table class="table table-striped table-hover align-middle">
+
+                        <thead class="table-primary">
+                            <tr>
+                                <th>No</th>
+                                <th>NPM</th>
+                                <th>Nama</th>
+                                <th>Program Studi</th>
+                                <th>Semester</th>
+                                <th>Status</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>1</td>
+                                <td>4525210001</td>
+                                <td>Andi Pratama</td>
+                                <td>Teknik Informatika</td>
+                                <td>3</td>
+                                <td>
+                                    <span class="badge text-bg-success">Aktif</span>
+                                </td>
+                                <td>
+                                    <button class="btn btn-outline-primary btn-sm">Detail</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>2</td>
+                                <td>4525210002</td>
+                                <td>Siti Rahma</td>
+                                <td>Teknik Informatika</td>
+                                <td>3</td>
+                                <td>
+                                    <span class="badge text-bg-success">Aktif</span>
+                                </td>
+                                <td>
+                                    <button class="btn btn-outline-primary btn-sm">Detail</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>3</td>
+                                <td>4525210003</td>
+                                <td>Budi Santoso</td>
+                                <td>Sistem Informasi</td>
+                                <td>5</td>
+                                <td>
+                                    <span class="badge text-bg-success">Aktif</span>
+                                </td>
+                                <td>
+                                    <button class="btn btn-outline-primary btn-sm">Detail</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>4</td>
+                                <td>4525210004</td>
+                                <td>Dina Putri</td>
+                                <td>Teknik Informatika</td>
+                                <td>3</td>
+                                <td>
+                                    <span class="badge text-bg-success">Aktif</span>
+                                </td>
+                                <td>
+                                    <button class="btn btn-outline-primary btn-sm">Detail</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>5</td>
+                                <td>4525210005</td>
+                                <td>Rizky Maulana</td>
+                                <td>Teknik Industri</td>
+                                <td>5</td>
+                                <td>
+                                    <span class="badge text-bg-warning">Cuti</span>
+                                </td>
+                                <td>
+                                    <button class="btn btn-outline-primary btn-sm">Detail</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>6</td>
+                                <td>4525210006</td>
+                                <td>Nabila Putri</td>
+                                <td>Sistem Informasi</td>
+                                <td>3</td>
+                                <td>
+                                    <span class="badge text-bg-success">Aktif</span>
+                                </td>
+                                <td>
+                                    <button class="btn btn-outline-primary btn-sm">Detail</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>7</td>
+                                <td>4525210007</td>
+                                <td>Fajar Ramadhan</td>
+                                <td>Teknik Informatika</td>
+                                <td>7</td>
+                                <td>
+                                    <span class="badge text-bg-success">Aktif</span>
+                                </td>
+                                <td>
+                                    <button class="btn btn-outline-primary btn-sm">Detail</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>8</td>
+                                <td>4525210008</td>
+                                <td>Putri Amelia</td>
+                                <td>Teknik Industri</td>
+                                <td>3</td>
+                                <td>
+                                    <span class="badge text-bg-success">Aktif</span>
+                                </td>
+                                <td>
+                                    <button class="btn btn-outline-primary btn-sm">Detail</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>9</td>
+                                <td>4525210009</td>
+                                <td>Raka Firmansyah</td>
+                                <td>Sistem Informasi</td>
+                                <td>5</td>
+                                <td>
+                                    <span class="badge text-bg-danger">Nonaktif</span>
+                                </td>
+                                <td>
+                                    <button class="btn btn-outline-primary btn-sm">Detail</button>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>10</td>
+                                <td>4525210010</td>
+                                <td>Intan Permata</td>
+                                <td>Teknik Informatika</td>
+                                <td>3</td>
+                                <td>
+                                    <span class="badge text-bg-success">Aktif</span>
+                                </td>
+                                <td>
+                                    <button class="btn btn-outline-primary btn-sm">Detail</button>
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <!-- Informasi Tabel -->
+                <div class="d-flex flex-column flex-md-row justify-content-between gap-2 mt-3">
+
+                    <small class="text-secondary">
+                        Menampilkan 10 data mahasiswa
+                    </small>
+
+                    <button class="btn btn-outline-primary btn-sm">
+                        Lihat Semua Data
+                    </button>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white text-center py-3 mt-4">
+        <p class="mb-0">
+            Dashboard Akademik &copy; 2026 | Teknik Informatika
+        </p>
+    </footer>
+
+    <!-- Bootstrap JavaScript CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
