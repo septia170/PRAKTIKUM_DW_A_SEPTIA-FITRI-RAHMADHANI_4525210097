@@ -1,192 +1,200 @@
-# Tugas Praktikum 11 – Dashboard Akademik Bootstrap 5
+# DASHBOARD AKADEMIK
+## Praktikum Desain Web – Pertemuan 9
+### Bootstrap Framework: Grid System dan Table Responsif
 
-## 1. Deskripsi Project
+## 1. Identitas Mahasiswa
+- **Nama:** Septia Fitri Rahmadhani
+- **NPM:** 4525210097
+- **Program Studi:** Teknik Informatika
+- **Fakultas:** Teknik
+- **Universitas:** Universitas Pancasila
 
-Project ini merupakan tugas individu Praktikum 11 yang dibuat menggunakan Bootstrap 5 melalui CDN. Halaman dashboard akademik menampilkan empat statistic cards dan tabel data mahasiswa yang berisi 10 baris data.
+## 2. Deskripsi Project
+Dashboard Akademik merupakan halaman website yang dibuat menggunakan Bootstrap 5 untuk menampilkan informasi akademik secara terstruktur dan responsif. Dashboard ini menampilkan empat kartu statistik yang berisi informasi jumlah mahasiswa, jumlah dosen, program studi, dan mahasiswa aktif.
 
-Dashboard dibuat menggunakan grid system Bootstrap agar tata letak dapat menyesuaikan ukuran layar HP, tablet, dan laptop.
+Selain itu, terdapat tabel data mahasiswa yang menampilkan 10 data dengan informasi NPM, nama, program studi, semester, status, dan aksi. Tampilan website dirancang agar dapat menyesuaikan ukuran layar HP, tablet, dan laptop.
 
-## 2. Tujuan Praktikum
+## 3. Tujuan Praktikum
+1. Memahami penggunaan framework Bootstrap 5.
+2. Menghubungkan Bootstrap menggunakan CDN.
+3. Memahami konsep grid system yang terdiri dari container, row, dan column.
+4. Menerapkan breakpoint untuk membuat tampilan responsif.
+5. Membuat empat kartu statistik menggunakan komponen Card.
+6. Membuat tabel menggunakan class table-striped, table-hover, dan table-responsive.
+7. Menerapkan utility classes, badge, dan button Bootstrap.
+8. Memahami perubahan tata letak pada ukuran layar HP, tablet, dan laptop.
 
-- Memahami penggunaan Bootstrap 5 melalui CDN.
-- Memahami grid system Bootstrap.
-- Menerapkan breakpoint pada halaman web.
-- Membuat statistic cards menggunakan komponen Card.
-- Membuat tabel responsif menggunakan Bootstrap.
-- Menggunakan utility classes, badge, dan button.
-- Memahami fungsi container, row, dan column.
-
-## 3. Teknologi yang Digunakan
-
-- HTML5
-- CSS3
-- Bootstrap 5.3 melalui CDN
-- Visual Studio Code
-
-## 4. Struktur Folder Project
-
-    Praktikum-11-Dashboard-Akademik/
-    ├── index.html
-    ├── css/
-    │   └── style.css
-    ├── README.md
-    └── screenshot/
-        ├── hp.png
-        ├── tablet.png
-        └── laptop.png
+## 4. Teknologi yang Digunakan
+- **HTML5:** Membuat struktur halaman Dashboard Akademik.
+- **CSS3:** Mengatur tampilan tambahan website.
+- **Bootstrap 5.3.8:** Mengatur grid system, komponen, utility classes, dan tampilan responsif melalui CDN.
+- **Visual Studio Code:** Digunakan untuk menulis dan mengedit kode program.
+- **Google Chrome:** Digunakan untuk menjalankan dan menguji website.
 
 ## 5. Fitur Dashboard
 
-Dashboard akademik memiliki beberapa fitur:
+### A. Navbar
+Menampilkan nama Dashboard Akademik dan keterangan Admin Akademik.
 
-1. Navbar yang menampilkan nama Dashboard Akademik.
-2. Header yang berisi judul dan keterangan dashboard.
-3. Empat statistic cards yang menampilkan Total Mahasiswa, Total Dosen, Program Studi, dan Mahasiswa Aktif.
-4. Tabel data mahasiswa yang berisi 10 baris data.
-5. Badge untuk menampilkan status mahasiswa.
-6. Button Tambah Data, Detail, dan Lihat Semua Data.
-7. Footer halaman.
-8. Responsive layout untuk ukuran layar HP, tablet, dan laptop.
+### B. Header
+Menampilkan judul Dashboard Akademik dan informasi singkat mengenai isi dashboard.
 
-## 6. Penerapan Bootstrap 5
+### C. Empat Kartu Statistik
+Menampilkan informasi akademik:
+1. Total Mahasiswa: 1.250.
+2. Total Dosen: 85.
+3. Program Studi: 8.
+4. Mahasiswa Aktif: 1.180.
 
-### Bootstrap CDN
+### D. Tabel Data Mahasiswa
+Menampilkan 10 data mahasiswa dengan kolom:
+- Nomor.
+- NPM.
+- Nama.
+- Program Studi.
+- Semester.
+- Status.
+- Aksi.
 
-Bootstrap dipasang melalui CDN dengan memasukkan link CSS Bootstrap pada bagian head HTML. File JavaScript Bootstrap juga dipanggil melalui CDN pada bagian bawah body.
+### E. Badge
+Digunakan untuk membedakan status mahasiswa, yaitu Aktif, Cuti, dan Nonaktif.
 
-CSS buatan sendiri diletakkan setelah Bootstrap agar dapat memberikan penyesuaian pada tampilan.
+### F. Button
+Menampilkan tombol Tambah Data, Detail, dan Lihat Semua Data sebagai elemen antarmuka dashboard.
 
-### Grid System
+### G. Footer
+Menampilkan informasi hak cipta dan program studi.
 
-Grid system digunakan untuk mengatur tata letak halaman dashboard. Grid system terdiri dari container, row, dan column.
+## 6. Penerapan Bootstrap CDN
 
-### Container
+Bootstrap 5.3.8 dihubungkan melalui CDN pada bagian `<head>` menggunakan file CSS Bootstrap.
 
-Container digunakan untuk membatasi lebar konten dan mengatur posisi konten agar berada di tengah halaman. Pada dashboard, container digunakan untuk membungkus navbar, header, bagian statistik, tabel, dan footer.
+File JavaScript Bootstrap dipanggil melalui CDN pada bagian bawah `<body>`. CSS buatan sendiri ditempatkan setelah CSS Bootstrap agar dapat menyesuaikan tampilan bawaan Bootstrap.
 
-### Row
+## 7. Penerapan Grid System
 
-Row digunakan untuk membuat baris yang menampung beberapa column. Row juga membantu mengatur jarak antar kolom menggunakan gutter.
+Grid system Bootstrap digunakan untuk mengatur tata letak halaman dengan tiga bagian utama.
 
-### Column
+### A. Container
+`container` digunakan untuk membatasi lebar konten dan menempatkan isi halaman agar berada di tengah. Pada website ini, container digunakan pada navbar, header, dan bagian utama dashboard.
 
-Column digunakan untuk membagi ruang di dalam row. Pada dashboard, column digunakan untuk mengatur posisi statistic cards agar jumlah kolom berubah sesuai ukuran layar.
+### B. Row
+`row` digunakan untuk membuat baris yang menampung beberapa kolom. Pada dashboard, row digunakan untuk mengelompokkan empat kartu statistik dalam satu baris responsif.
 
-## 7. Penerapan Breakpoint
+### C. Column
+`column` digunakan untuk membagi ruang di dalam row. Class kolom mengatur lebar kartu berdasarkan ukuran layar menggunakan `col-12`, `col-md-6`, dan `col-lg-3`.
 
-Breakpoint digunakan untuk mengubah tata letak berdasarkan lebar layar perangkat.
+## 8. Penerapan Breakpoint Responsif
 
-Class yang digunakan pada statistic cards adalah:
+Breakpoint digunakan agar tampilan dashboard dapat menyesuaikan ukuran layar perangkat.
 
-- `col-12` untuk layar HP.
-- `col-md-6` untuk layar tablet.
-- `col-lg-3` untuk layar laptop.
+Class yang digunakan pada empat kartu statistik:
 
-Perubahan layout:
+- `col-12`: Kartu ditampilkan dalam satu kolom pada layar kecil.
+- `col-md-6`: Kartu ditampilkan dalam dua kolom mulai breakpoint medium.
+- `col-lg-3`: Kartu ditampilkan dalam empat kolom mulai breakpoint large.
 
-### HP
+### A. Tampilan HP
+Pada layar HP, empat kartu statistik ditampilkan dalam satu kolom sehingga setiap kartu memiliki lebar penuh. Tabel menggunakan table-responsive agar dapat digeser secara horizontal.
 
-Pada layar HP, statistic cards ditampilkan dalam satu kolom. Setiap card memiliki lebar penuh sehingga card ditampilkan secara berurutan dari atas ke bawah.
+### B. Tampilan Tablet
+Pada layar tablet, empat kartu statistik ditampilkan dalam dua kolom sehingga susunan kartu menjadi lebih ringkas dan teratur.
 
-### Tablet
+### C. Tampilan Laptop
+Pada layar laptop, empat kartu statistik ditampilkan dalam empat kolom dalam satu baris. Tabel juga memiliki ruang yang lebih luas untuk menampilkan informasi mahasiswa.
 
-Pada layar tablet, statistic cards ditampilkan dalam dua kolom. Pengaturan menggunakan `col-md-6`.
+## 9. Penerapan Utility Classes
 
-### Laptop
+Utility classes digunakan untuk mengatur tampilan tanpa harus membuat seluruh aturan CSS sendiri.
 
-Pada layar laptop, statistic cards ditampilkan dalam empat kolom. Pengaturan menggunakan `col-lg-3`.
+Class yang diterapkan antara lain:
 
-## 8. Penerapan Utility Classes
+| Class Bootstrap | Fungsi |
+|---|---|
+| `bg-primary` | Memberikan warna latar utama |
+| `text-white` | Memberikan warna teks putih |
+| `text-secondary` | Memberikan warna teks sekunder |
+| `text-center` | Mengatur teks agar berada di tengah |
+| `fw-bold` | Membuat teks menjadi tebal |
+| `mt-4` | Memberikan margin atas |
+| `mb-3` | Memberikan margin bawah |
+| `py-3` | Memberikan padding atas dan bawah |
+| `shadow-sm` | Memberikan bayangan ringan |
+| `d-flex` | Mengatur elemen menggunakan Flexbox |
+| `gap-2` | Memberikan jarak antar elemen |
+| `align-middle` | Mengatur posisi vertikal isi tabel |
 
-Utility classes digunakan untuk mengatur tampilan secara langsung menggunakan class Bootstrap tanpa perlu menulis CSS tambahan.
+## 10. Penerapan Komponen Bootstrap
 
-Utility classes yang digunakan:
+### A. Card
+Card digunakan untuk menampilkan empat informasi statistik akademik, yaitu Total Mahasiswa, Total Dosen, Program Studi, dan Mahasiswa Aktif.
 
-- `bg-primary` untuk memberikan warna latar biru.
-- `text-white` untuk memberikan warna teks putih.
-- `text-secondary` untuk memberikan warna teks sekunder.
-- `fw-bold` untuk membuat teks tebal.
-- `text-center` untuk mengatur teks berada di tengah.
-- `mt-4` untuk memberikan margin atas.
-- `mb-3` untuk memberikan margin bawah.
-- `py-3` untuk memberikan padding atas dan bawah.
-- `shadow-sm` untuk memberikan bayangan ringan.
-- `d-flex` untuk mengatur elemen menggunakan flexbox.
-- `gap-2` untuk memberikan jarak antar elemen.
-- `align-middle` untuk mengatur posisi vertikal isi tabel.
+### B. Button
+Button digunakan sebagai elemen tombol pada dashboard, seperti Tambah Data, Detail, dan Lihat Semua Data.
 
-## 9. Penerapan Komponen Bootstrap
+### C. Badge
+Badge digunakan untuk memberikan tanda status mahasiswa dengan warna berbeda:
+- Hijau untuk Aktif.
+- Kuning untuk Cuti.
+- Merah untuk Nonaktif.
 
-### Card
+## 11. Penerapan Tabel Responsif
 
-Card digunakan untuk menampilkan informasi statistik akademik. Pada dashboard terdapat empat cards yang menampilkan jumlah mahasiswa, dosen, program studi, dan mahasiswa aktif.
+Tabel data mahasiswa menggunakan beberapa class Bootstrap:
 
-### Button
+- `table`: Memberikan tampilan dasar tabel.
+- `table-striped`: Memberikan warna selang-seling pada baris tabel.
+- `table-hover`: Memberikan efek ketika kursor diarahkan ke baris tabel.
+- `table-responsive`: Memungkinkan tabel digeser secara horizontal pada layar kecil.
+- `align-middle`: Mengatur posisi isi tabel agar sejajar secara vertikal.
 
-Button digunakan sebagai pelengkap tampilan dan menampilkan tombol Tambah Data, Detail, dan Lihat Semua Data.
+Tabel menampilkan minimal 10 data mahasiswa sesuai ketentuan tugas praktikum.
 
-### Badge
+## 12. Struktur Folder Project
 
-Badge digunakan untuk menampilkan label status mahasiswa seperti Aktif, Cuti, dan Nonaktif dengan warna yang berbeda.
+```text
+pertemuan 9/
+├── index.html
+├── README.md
+├── css/
+│   └── style.css
+└── screenshot/
+    ├── HP.png
+    ├── Tablet.png
+    └── Laptop.png
+```
 
-## 10. Penerapan Tabel Bootstrap
+## 13. Cara Menjalankan Website
+1. Buka folder project menggunakan Visual Studio Code.
+2. Pastikan file index.html, folder css, dan folder screenshot tersedia.
+3. Buka file index.html.
+4. Klik kanan dan pilih Open with Live Server.
+5. Website Dashboard Akademik akan ditampilkan melalui browser.
+6. Pastikan komputer terhubung ke internet agar Bootstrap CDN dapat dimuat.
+7. Uji tampilan website menggunakan ukuran layar HP, tablet, dan laptop.
 
-Tabel menggunakan beberapa class Bootstrap:
+## 14. Perubahan, Masalah, dan Solusi
 
-- `table` digunakan untuk memberikan styling dasar tabel.
-- `table-striped` digunakan untuk memberikan warna selang-seling pada baris tabel.
-- `table-hover` digunakan untuk memberikan efek saat kursor diarahkan ke baris tabel.
-- `table-responsive` digunakan agar tabel dapat digeser secara horizontal ketika lebar tabel melebihi layar.
-- `align-middle` digunakan untuk mengatur posisi isi tabel secara vertikal.
+Pada praktikum Desain Web Pertemuan 9, saya membuat halaman Dashboard Akademik menggunakan Bootstrap 5.3.8 melalui CDN. Halaman ini berisi navbar, header, empat kartu statistik, tabel data mahasiswa sebanyak 10 baris, badge status, button, dan footer.
 
-## 11. Perubahan Layout pada Tiga Ukuran Layar
+Perubahan yang dilakukan adalah menerapkan grid system menggunakan container, row, dan column untuk mengatur tata letak halaman. Saya menggunakan breakpoint `col-12`, `col-md-6`, dan `col-lg-3` agar empat kartu statistik dapat berubah menjadi satu kolom pada HP, dua kolom pada tablet, dan empat kolom pada laptop. Selain itu, tabel menggunakan class table-striped, table-hover, dan table-responsive agar tampilannya lebih teratur dan dapat menyesuaikan layar perangkat.
 
-### HP
+Masalah yang ditemukan adalah tampilan tabel memiliki banyak kolom sehingga dapat melebihi lebar layar HP. Selain itu, susunan kartu statistik perlu disesuaikan agar tetap rapi pada ukuran layar yang berbeda. Solusi yang dilakukan adalah menggunakan table-responsive agar tabel dapat digeser secara horizontal serta menerapkan grid system dan breakpoint Bootstrap untuk mengatur susunan kartu statistik.
 
-Pada ukuran HP, statistic cards ditampilkan dalam satu kolom. Tabel menggunakan table-responsive agar data tetap dapat dilihat dengan cara menggeser tabel secara horizontal.
+Pengujian dilakukan pada tiga ukuran layar, yaitu HP, tablet, dan laptop. Hasil pengujian menunjukkan bahwa tata letak kartu statistik dapat menyesuaikan ukuran layar dan tabel tetap dapat diakses pada perangkat dengan layar kecil.
 
-### Tablet
+## 15. Dokumentasi Screenshot
 
-Pada ukuran tablet, statistic cards ditampilkan dalam dua kolom. Layout menyesuaikan lebar layar sehingga cards tidak terlalu sempit.
+Dokumentasi hasil pengerjaan terdiri dari:
 
-### Laptop
+1. **HP.png:** Menampilkan dashboard pada ukuran layar HP dengan empat kartu statistik dalam satu kolom.
+2. **Tablet.png:** Menampilkan dashboard pada ukuran layar tablet dengan empat kartu statistik dalam dua kolom.
+3. **Laptop.png:** Menampilkan dashboard pada ukuran layar laptop dengan empat kartu statistik dalam empat kolom.
 
-Pada ukuran laptop, statistic cards ditampilkan dalam empat kolom. Tabel ditampilkan lebih luas sehingga data dapat terlihat lebih lengkap.
+## 16. Kesimpulan
 
-## 12. Masalah dan Solusi
+Melalui praktikum Pertemuan 9, saya memahami penggunaan Bootstrap 5 untuk membuat halaman website yang responsif. Saya dapat menerapkan grid system menggunakan container, row, dan column, serta menggunakan breakpoint untuk menyesuaikan tampilan pada HP, tablet, dan laptop.
 
-### Masalah
+Saya juga memahami penggunaan komponen Card, Button, Badge, utility classes, dan tabel responsif. Dengan penerapan Bootstrap, pembuatan tampilan dashboard menjadi lebih terstruktur dan mudah disesuaikan dengan berbagai ukuran layar.
 
-Pada ukuran layar yang lebih kecil, susunan cards dan tabel dapat menjadi kurang teratur apabila tidak menggunakan grid system dan breakpoint. Tabel yang memiliki banyak kolom juga dapat melebihi lebar layar HP.
-
-### Solusi
-
-Masalah tersebut diatasi dengan menggunakan grid system Bootstrap 5, breakpoint, dan table-responsive. Grid system digunakan untuk mengatur pembagian kolom, breakpoint untuk mengubah tata letak sesuai ukuran layar, dan table-responsive untuk memungkinkan tabel digeser secara horizontal pada layar yang lebih kecil.
-
-## 13. Dokumentasi Screenshot
-
-Screenshot hasil dashboard diambil pada tiga ukuran layar:
-
-- HP: Menampilkan statistic cards dalam satu kolom.
-- Tablet: Menampilkan statistic cards dalam dua kolom.
-- Laptop: Menampilkan statistic cards dalam empat kolom.
-
-Screenshot disimpan pada folder screenshot.
-
-## 14. Kesimpulan
-
-Pada praktikum ini, saya membuat dashboard akademik menggunakan Bootstrap 5 melalui CDN. Saya menggunakan grid system, breakpoint, utility classes, card, badge, button, serta tabel responsif.
-
-Melalui praktikum ini, saya memahami fungsi container, row, dan column serta bagaimana Bootstrap membantu membuat tampilan halaman web yang dapat menyesuaikan berbagai ukuran layar.
-
-## 15. Identitas
-
-Nama: Septia Fitri Rahmadhani
-
-NPM: 4525210097
-
-Program Studi: Teknik Informatika
-
-Fakultas: Fakultas Teknik
-
-Universitas Pancasila
+**Copyright © 2026 Septia Fitri Rahmadhani.**
